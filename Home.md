@@ -1,0 +1,3 @@
+Welcome to the fedi.watch wiki! We are just getting started ...
+
+See the original idea here: https://hack.opendata.ch/project/911
